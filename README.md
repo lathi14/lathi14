@@ -1,16 +1,39 @@
-## Hi there 👋
+# Hi, I'm Lathi! 👋
 
-<!--
-**lathi14/lathi14** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Computer Science Engineering Student | Aspiring Software Developer
 
-Here are some ideas to get you started:
+I'm a Computer Science Engineering student passionate about technology, problem-solving, and building practical projects.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I'm currently strengthening my programming fundamentals and exploring web development while preparing for software development opportunities.
+
+### 💻 Technical Skills
+
+- **Programming Language:** Java
+- **Web Technologies:** HTML, CSS
+- **Tools:** Git, GitHub (Learning)
+
+### 🌱 Currently Learning
+
+- Java Programming and Problem Solving
+- Data Structures and Algorithms
+- Git and GitHub
+- Web Development
+
+### 🎯 Goals
+
+- Build practical projects and improve my technical skills.
+- Develop strong problem-solving abilities.
+- Contribute to meaningful projects.
+- Prepare for internships and campus placements.
+
+### 📌 Projects
+
+Coming soon! Currently working towards building and documenting my projects.
+
+### 🤝 Connect With Me
+
+- GitHub: [@lathi14](https://github.com/lathi14)
+
+---
+
+⭐ *Learning, building, and growing one step at a time.*
