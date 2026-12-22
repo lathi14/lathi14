@@ -1,39 +1,44 @@
-# Hi, I'm Lathi! 👋
+# Hey there! I'm Lathi Sri 👋
 
 ### Computer Science Engineering Student | Aspiring Software Developer
 
-I'm a Computer Science Engineering student passionate about technology, problem-solving, and building practical projects.
+Welcome to my GitHub profile! 
 
-I'm currently strengthening my programming fundamentals and exploring web development while preparing for software development opportunities.
+I'm a Computer Science Engineering student interested in software development, problem-solving, and creating useful projects. I'm continuously learning and improving my technical skills through hands-on practice.
 
-### 💻 Technical Skills
+---
 
-- **Programming Language:** Java
-- **Web Technologies:** HTML, CSS
-- **Tools:** Git, GitHub (Learning)
+### 💻 Tech Stack
+
+| Category | Technologies |
+|---|---|
+| Programming | Java |
+| Web Development | HTML, CSS |
+| Version Control | Git, GitHub |
 
 ### 🌱 Currently Learning
 
-- Java Programming and Problem Solving
+- Java problem-solving
 - Data Structures and Algorithms
 - Git and GitHub
-- Web Development
+- Practical web development
 
-### 🎯 Goals
+### 🚀 What I'm Working Towards
 
-- Build practical projects and improve my technical skills.
-- Develop strong problem-solving abilities.
-- Contribute to meaningful projects.
-- Prepare for internships and campus placements.
+- Building real-world projects.
+- Strengthening programming fundamentals.
+- Improving problem-solving skills.
+- Preparing for software internships and placements.
 
-### 📌 Projects
+### 📂 My Projects
 
-Coming soon! Currently working towards building and documenting my projects.
+- **Coding Journey** – My programming learning repository.
+- **More projects coming soon!**
 
-### 🤝 Connect With Me
+### 📫 Connect With Me
 
 - GitHub: [@lathi14](https://github.com/lathi14)
 
 ---
 
-⭐ *Learning, building, and growing one step at a time.*
+*Learning every day. Building step by step. Growing continuously.* ✨
